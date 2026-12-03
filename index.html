@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🧠 Quiz Master</h1>
+        <p>Test your knowledge and challenge yourself!</p>
+      </header>
+
+      <div class="quiz-box" id="quizBox">
+        <div class="quiz-header">
+          <span id="questionNumber">Question 1 of 10</span>
+          <span id="score">Score: 0</span>
+        </div>
+
+        <div class="progress-container">
+          <div id="progressBar"></div>
+        </div>
+
+        <h2 id="question">Loading question...</h2>
+
+        <div id="options" class="options">
+          <!-- Answer options appear here -->
+        </div>
+
+        <p id="feedback" aria-live="polite"></p>
+
+        <button id="nextBtn" disabled>Next Question →</button>
+      </div>
+
+      <div class="result-box" id="resultBox" hidden>
+        <h2>🎉 Quiz Completed!</h2>
+        <p id="finalScore"></p>
+        <p id="resultMessage"></p>
+        <button id="restartBtn">Restart Quiz</button>
+      </div>
+
+      <footer>
+        <p>Interactive Quiz App | Built with HTML, CSS & JavaScript</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
